@@ -1,0 +1,79 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            margin: 0;
+            height: 100vh; 
+            justify-content: center;
+            align-items: center;
+            background: #f2f2f2;
+            font-family: Arial;
+        }
+
+        .card {
+
+            width: 400px;
+            height: 200px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 12px;
+            display: flex;
+        }
+         
+        .card img {
+           width: 150px;
+            height: 150px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+            display: flex;
+        
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .card-title {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .card-desc {
+            font-size: 14px;
+            margin: 20px;
+            color: #555;
+        }
+
+        .card button {
+            margin-top: 15px;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 10px;
+
+        }
+
+
+    </style>
+
+</head>
+<body>
+
+    <div class="card">
+            <img src = "personne.png">
+            <div class="card-content">
+                <div class="card-title">full name</div>
+                <div Class="card-desc">A short description about this person.</div>
+                <button>More</button>
+         </div>  
+    </div>
+
+</body>
+</html>
